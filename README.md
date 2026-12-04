@@ -21,6 +21,11 @@ KenzanPatches is one RPCS3 patch file, `imported_patch.yml`. Each change is an e
 
 **[Download 3.2](https://github.com/CptPakundo/KenzanPatches/releases/latest)** · **[Try 4.0 Beta 1](https://github.com/CptPakundo/KenzanPatches/releases/tag/v4.0-beta.1)** · [Install](#install) · [120 FPS setup](#120-fps-setup) · [Aspect ratio setup](#aspect-ratio-setup) · [Map markers](#map-markers) · [Supported versions](#supported-versions) · [Coming from 3.1](#coming-from-31) · [Coming from 3.0](#coming-from-30) · [Coming from 2.2](#coming-from-22-or-older) · [All entries](#all-entries) · [Troubleshooting](#troubleshooting)
 
+> [!WARNING]
+> **4.0 Beta 1 crashes at the title screen on RPCS3 0.0.44-20684 and newer** (released December 3, 2026), because of a change in how RPCS3 sets up patch memory. Until Beta 2, play Beta 1 on RPCS3 0.0.44-20683 or older. 3.2 stays the current release.
+>
+> **4.0 Beta 2 is in development** and fixes this, along with many polish fixes and new features.
+
 > [!TIP]
 > **4.0 Beta 1 is out as a pre-release.** 3.2 stays the current release; try the beta if you want the new features early and don't mind [reporting what you find](https://github.com/CptPakundo/KenzanPatches/issues). Back up your saves first.
 >
